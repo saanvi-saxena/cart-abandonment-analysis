@@ -85,7 +85,7 @@ The interactive Power BI dashboard contains two pages:
 - **Page 1 – Executive Overview:** Key performance indicators and overall project summary.
 - **Page 2 – Cart Abandonment Analysis:** Conversion funnel, device analysis, category analysis, payment failure analysis, and hourly trends, with interactive slicers.
 
-Dashboard file: [Cart_Abandonment_Dashboard.pbix](Cart_Abandonment_Dashboard.pbix)
+Dashboard file: [Cart_Abandonment_Dashboard.pbix](powerbi/Cart_Abandonment_Dashboard.pbix)
 
 ## Project Structure
 
